@@ -1,0 +1,41 @@
+{
+  "todos": {
+    "Coordinator": {
+      "1": {
+        "id": "1",
+        "content": "Pesquisar ferramentas de automação de marketing imobiliário",
+        "details": "Identificar e analisar as principais plataformas de automação de marketing voltadas para o setor imobiliário, incluindo recursos, preços e casos de uso.",
+        "status": "pending",
+        "priority": "high"
+      },
+      "2": {
+        "id": "2",
+        "content": "Investigar agentes de IA para vendas imobiliárias",
+        "details": "Buscar informações sobre chatbots, assistentes virtuais e agentes de IA específicos para vendas de imóveis, suas funcionalidades e eficácia.",
+        "status": "pending",
+        "priority": "high"
+      },
+      "3": {
+        "id": "3",
+        "content": "Analisar estratégias de marketing digital imobiliário",
+        "details": "Pesquisar tendências atuais, melhores práticas e casos de sucesso em marketing digital para o setor imobiliário.",
+        "status": "pending",
+        "priority": "high"
+      },
+      "4": {
+        "id": "4",
+        "content": "Explorar dados de usuários e ferramentas específicas",
+        "details": "Buscar informações sobre plataformas como TripAdvisor, Google Maps e outras ferramentas que podem ser integradas para marketing imobiliário.",
+        "status": "pending",
+        "priority": "medium"
+      },
+      "5": {
+        "id": "5",
+        "content": "Sintetizar insights e criar relatório final",
+        "details": "Compilar todos os achados em um relatório abrangente com recomendações práticas e estratégias implementáveis.",
+        "status": "pending",
+        "priority": "high"
+      }
+    }
+  }
+}
