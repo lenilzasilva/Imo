@@ -11,7 +11,7 @@
       "2": {
         "id": "2",
         "content": "Desenvolver plataforma web full-stack para imobiliária",
-        "details": "Criar sistema completo com: 1) Dashboard principal com métricas de vendas, 2) Gestão de imóveis e leads, 3) Integração com APIs externas (ManyChat, Listmonk, Google Analytics), 4) Painéis de automação, 5) Relatórios e analytics, 6) Sistema de login para equipe",
+        "details": "Criar sistema completo com: 1) Dashboard principal com métricas de vendas, 2) Gestão de imóveis e leads, 3) WORKFLOW DE CRIAÇÃO DE ANÚNCIOS com templates, 4) PROCESSAMENTO DE IMAGENS com marca d'água automática, 5) Integração com APIs externas (ManyChat, Listmonk, Google Analytics), 6) Painéis de automação, 7) Relatórios e analytics, 8) Sistema de login para equipe, 9) ARQUITETURA ESCALÁVEL para futuras funcionalidades",
         "status": "pending",
         "priority": "high"
       },
