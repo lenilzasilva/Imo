@@ -1,0 +1,279 @@
+{
+  "_source_id": 38,
+  "sources": {
+    "Ferramentas de Automação de Marketing para Corretores de Imóveis": {
+      "https://www.leadlovers.com/planos": {
+        "id": 1,
+        "publisher": "Leadlovers",
+        "url": "https://www.leadlovers.com/planos",
+        "title": "Planos e Preços Leadlovers",
+        "info": "Planos completos desde R$ 87/mês com automação de email, WhatsApp, Instagram, CRM e captura de leads"
+      },
+      "https://manychat.com/pt/pricing": {
+        "id": 2,
+        "publisher": "ManyChat",
+        "url": "https://manychat.com/pt/pricing",
+        "title": "Planos de Preços ManyChat",
+        "info": "Planos gratuito até $15/mês (Pro) com automação de WhatsApp, Facebook, Instagram e recursos de IA"
+      },
+      "https://www.twilio.com/pt-br/whatsapp/pricing": {
+        "id": 3,
+        "publisher": "Twilio",
+        "url": "https://www.twilio.com/pt-br/whatsapp/pricing",
+        "title": "Preços API WhatsApp",
+        "info": "Tarifa de US$ 0,005 por mensagem + taxas da Meta, com diferentes categorias de mensagens"
+      },
+      "https://www.rdstation.com/planos/marketing/": {
+        "id": 4,
+        "publisher": "RD Station",
+        "url": "https://www.rdstation.com/planos/marketing/",
+        "title": "Planos RD Station Marketing",
+        "info": "Planos de R$ 50/mês a R$ 1.121/mês com automação de email, landing pages e CRM imobiliário"
+      },
+      "https://mailchimp.com/pt-br/pricing/marketing/": {
+        "id": 5,
+        "publisher": "Mailchimp",
+        "url": "https://mailchimp.com/pt-br/pricing/marketing/",
+        "title": "Planos de Preços Mailchimp",
+        "info": "Planos de R$ 0 a R$ 350/mês com email marketing, automação e recursos avançados"
+      },
+      "https://kit.com/pricing": {
+        "id": 6,
+        "publisher": "Kit (ConvertKit)",
+        "url": "https://kit.com/pricing",
+        "title": "Planos de Preços ConvertKit",
+        "info": "Planos de $0 a $66/mês focados em criadores com automação de email avançada"
+      },
+      "https://www.blip.ai/whatsapp/": {
+        "id": 7,
+        "publisher": "Blip",
+        "url": "https://www.blip.ai/whatsapp/",
+        "title": "Solução WhatsApp Business API",
+        "info": "Planos de R$ 2.981/mês a consulta com chatbot, IA e automação para WhatsApp"
+      },
+      "https://imobi.superlogica.com/inovacao-e-inteligencia-imobiliaria": {
+        "id": 8,
+        "publisher": "Superlógica",
+        "url": "https://imobi.superlogica.com/inovacao-e-inteligencia-imobiliaria",
+        "title": "CRM Superlógica Imobi",
+        "info": "CRM com IA para otimização de anúncios, criação de conteúdo e análise de dados"
+      },
+      "https://imobilead.me/": {
+        "id": 9,
+        "publisher": "Imobilead",
+        "url": "https://imobilead.me/",
+        "title": "CRM Imobilead",
+        "info": "CRM especializado com planos de R$ 49,90 a R$ 349,90/mês, focado em gestão de leads"
+      },
+      "https://geact.com.br/": {
+        "id": 10,
+        "publisher": "GEACT",
+        "url": "https://geact.com.br/",
+        "title": "Plataforma GEACT",
+        "info": "Gestão completa de lançamentos imobiliários com assinatura eletrônica e análise de crédito"
+      }
+    },
+    "Agentes de IA e Chatbots para Corretores e Imobiliárias": {
+      "https://chatimob.com/": {
+        "id": 11,
+        "publisher": "ChatImob",
+        "url": "https://chatimob.com/",
+        "title": "IA para Imobiliárias | Atendimento WhatsApp",
+        "info": "Funcionalidades da IA especializada em imóveis, preços de R$ 0 a R$ 1.197/mês, qualificação de leads automática, integração WhatsApp API oficial, metas de 3x mais rápido e 300% aumento em vendas"
+      },
+      "https://www.useplaza.com.br/": {
+        "id": 12,
+        "publisher": "Plaza Technologies",
+        "url": "https://www.useplaza.com.br/",
+        "title": "Maya | A IA mais completa do mercado imobiliário",
+        "info": "IA generativa para pré-atendimento, qualificação automática de leads com 35% aumento, análise de crédito integrada, atendimento 24/7, integração com 50+ CRMs imobiliários, captação de R$ 5,5 milhões"
+      },
+      "https://www.beeia.com.br/chatbot-para-imobiliarias/": {
+        "id": 13,
+        "publisher": "Beeia",
+        "url": "https://www.beeia.com.br/chatbot-para-imobiliarias/",
+        "title": "Chatbot para Imobiliárias Automação de WhatsApp",
+        "info": "Plataforma de chatbot com planos de R$ 258,90 a R$ 589,90/mês, automação WhatsApp, roleta de atendimento, integração CRM, NPS e campanhas personalizadas"
+      },
+      "https://www.contact2sale.com/blog/como-automatizar-follow-up-na-sua-imobiliaria-2025/": {
+        "id": 14,
+        "publisher": "C2S Contact2sale",
+        "url": "https://www.contact2sale.com/blog/como-automatizar-follow-up-na-sua-imobiliaria-2025/",
+        "title": "Como automatizar o follow-up da sua imobiliária",
+        "info": "Estatísticas de follow-up automatizado: 95% dos leads precisam follow-up, 30% das vendas da F1 Cia Imobiliária veio do Leads Turbo, mínimo 8 contatos para fechar venda"
+      },
+      "https://sleekflow.io/pt-br/blog/chatbot-para-imobiliarias": {
+        "id": 15,
+        "publisher": "SleekFlow",
+        "url": "https://sleekflow.io/pt-br/blog/chatbot-para-imobiliarias",
+        "title": "Chatbots com agentes de IA para imobiliária",
+        "info": "AgentFlow para imobiliárias, base de conhecimento personalizada, lead scoring inteligente, agendamento automático de visitas, envio de documentos, análise preditiva"
+      },
+      "https://www.imobtotal.com.br/": {
+        "id": 16,
+        "publisher": "ImobTotal",
+        "url": "https://www.imobtotal.com.br/",
+        "title": "CRM, Site e IA Imobiliária que Triplica Visitas",
+        "info": "IA com resposta em 10 segundos, 430+ imobiliárias ativas, R$ 3,2 bilhões em VGV gerado, 75% de visitas agendadas, planos de R$ 99,90 a R$ 799/mês, triplicar visitas em 90 dias"
+      },
+      "https://lais.app/": {
+        "id": 17,
+        "publisher": "Laís IA",
+        "url": "https://lais.app/",
+        "title": "Laís IA - Atendimento Automatizado via WhatsApp",
+        "info": "Plataforma completa IA + CRM + WhatsApp, análise preditiva 95% precisão, planos de R$ 449 a R$ 1.898/mês, parceira oficial Meta WhatsApp, redução 70% tempo resposta"
+      },
+      "https://www.bizbot.com/blog/chatbot-roi-ultimate-guide-2025/": {
+        "id": 18,
+        "publisher": "BizBot",
+        "url": "https://www.bizbot.com/blog/chatbot-roi-ultimate-guide-2025/",
+        "title": "Chatbot ROI: Ultimate Guide 2025",
+        "info": "Chatbots lidam com até 70% das consultas, ROI de 200% em exemplo calculado, economia de $45k/ano em mão de obra, metas: <30s resposta, >70% FCR, >4.0/5 satisfação"
+      },
+      "https://clickup.com/pt-BR/blog/496887/ferramentas-de-ia-para-corretores-imobiliarios": {
+        "id": 19,
+        "publisher": "ClickUp",
+        "url": "https://clickup.com/pt-BR/blog/496887/ferramentas-de-ia-para-corretores-imobiliarios",
+        "title": "15 melhores ferramentas de IA para corretores imobiliários",
+        "info": "Análise de 15 ferramentas incluindo Zillow, HouseCanary, Cotality, ChatGPT, Tableau AI, REimagineHome.ai, análise preditiva de mercado e automação de tarefas"
+      }
+    },
+    "Estratégias de Marketing Digital para o Setor Imobiliário 2025": {
+      "https://widesys.com.br/blog/tendencias-de-marketing-digital-para-o-mercado-imobiliario-em-2025/": {
+        "id": 20,
+        "publisher": "Widesys",
+        "url": "https://widesys.com.br/blog/tendencias-de-marketing-digital-para-o-mercado-imobiliario-em-2025/",
+        "title": "Tendências de marketing digital para o mercado imobiliário em 2025",
+        "info": "Tendências tecnológicas, sustentabilidade, novos modelos de moradia, personalização com IA e sistemas integrados para 2025"
+      },
+      "https://cupola.com.br/blog/inbound-marketing-imobiliario/": {
+        "id": 21,
+        "publisher": "Cupola",
+        "url": "https://cupola.com.br/blog/inbound-marketing-imobiliario/",
+        "title": "Inbound Marketing Imobiliário: conheça as estratégias",
+        "info": "Metodologia completa de inbound marketing com funil de fechamento, ferramentas de automação e integrações com CRM"
+      },
+      "https://pt.linkedin.com/pulse/marketing-imobili%C3%A1rio-como-usar-redes-sociais-para-vender-1ru2f": {
+        "id": 22,
+        "publisher": "LinkedIn",
+        "url": "https://pt.linkedin.com/pulse/marketing-imobili%C3%A1rio-como-usar-redes-sociais-para-vender-1ru2f",
+        "title": "Marketing imobiliário: como usar as redes sociais para vender mais?",
+        "info": "5 estratégias para otimização em redes sociais: conteúdo interativo, SEO demográfico, planejamento, parcerias e expertise"
+      },
+      "https://www.guiadocorretor.com.br/realidade-virtual-aumentada-imoveis/": {
+        "id": 23,
+        "publisher": "Guia do Corretor",
+        "url": "https://www.guiadocorretor.com.br/realidade-virtual-aumentada-imoveis/",
+        "title": "Realidade Virtual e Aumentada em Visitas a Imóveis",
+        "info": "Aplicações práticas de RV e RA: visitas 24/7, experiência imersiva, redução de custos e personalização em tempo real"
+      },
+      "https://blog.kenlo.com.br/guia-para-corretores-imobiliarios-2025/": {
+        "id": 24,
+        "publisher": "Kenlo",
+        "url": "https://blog.kenlo.com.br/guia-para-corretores-imobiliarios-2025/",
+        "title": "7 estratégias para corretores se destacarem ainda em 2025",
+        "info": "Uso de dados, marketing digital de precisão, conteúdo educativo e apresentação visual profissional"
+      },
+      "https://morada.ai/whatsapp-no-mercado-imobiliario/": {
+        "id": 25,
+        "publisher": "Morada AI",
+        "url": "https://morada.ai/whatsapp-no-mercado-imobiliario/",
+        "title": "WhatsApp no Mercado Imobiliário: Estratégias para Vender Mais",
+        "info": "Estratégias de WhatsApp Business: automação 24/7, qualificação de leads, integração com CRM e 165 milhões de usuários no Brasil"
+      },
+      "https://neilpatel.com/br/blog/marketing-imobiliario/": {
+        "id": 26,
+        "publisher": "Neil Patel",
+        "url": "https://neilpatel.com/br/blog/marketing-imobiliario/",
+        "title": "Marketing Imobiliário: O Que é, Como Funciona e Principais Vantagens",
+        "info": "Guia completo com 23 estratégias digitais, KPIs essenciais (ROI, CAC) e ferramentas para imobiliárias"
+      },
+      "https://canaltech.com.br/startup/proptechs-10-startups-do-mercado-imobiliario-que-facilitam-muito-a-sua-vida-165461/": {
+        "id": 27,
+        "publisher": "Canaltech",
+        "url": "https://canaltech.com.br/startup/proptechs-10-startups-do-mercado-imobiliario-que-facilitam-muito-a-sua-vida-165461/",
+        "title": "PropTechs: 10 startups do mercado imobiliário que facilitam muito a sua vida",
+        "info": "Cases de PropTechs brasileiras: QuintoAndar (plataforma digital), Loft (modelo iBuyer), Kzas (marketplace), Em Casa (assinatura digital)"
+      },
+      "https://digitalimobi.com.br/blog/marketing-digital-imobiliario": {
+        "id": 28,
+        "publisher": "Digital Imobi",
+        "url": "https://digitalimobi.com.br/blog/marketing-digital-imobiliario",
+        "title": "Marketing Imobiliário - Digital Imobi",
+        "info": "Métricas e KPIs específicos: CPL R$ 15-50, CVR 2-5%, LTV/CAC ideal 1:3, monitoramento semanal de dashboard essencial"
+      }
+    },
+    "Dados de Usuários e Ferramentas para Marketing Imobiliário": {
+      "https://mapsplatform.google.com/intl/pt-BR_br/solutions/real-estate/": {
+        "id": 29,
+        "publisher": "Google",
+        "url": "https://mapsplatform.google.com/intl/pt-BR_br/solutions/real-estate/",
+        "title": "Soluções para Imóveis - Plataforma Google Maps",
+        "info": "APIs específicas para setor imobiliário, funcionalidades de busca, geolocalização, análise de neighborhoods, mapas 3D e ferramentas de visualização com até 10.000 chamadas gratuitas por SKU por mês"
+      },
+      "https://developer-tripadvisor.com/content-api/": {
+        "id": 30,
+        "publisher": "TripAdvisor",
+        "url": "https://developer-tripadvisor.com/content-api/",
+        "title": "TripAdvisor Content API - Documentação Desatualizada",
+        "info": "APIs de reviews e conteúdo para hotéis, restaurantes e atrações, mas documento está desatualizado e redireciona para portal de desenvolvedores"
+      },
+      "https://www.datazap.com.br/": {
+        "id": 31,
+        "publisher": "DataZap",
+        "url": "https://www.datazap.com.br/",
+        "title": "DataZap - Inteligência Imobiliária Brasil",
+        "info": "Plataforma líder em big data imobiliário com Precificação API (mais de 10.000 imóveis estimados em 2 semanas), estudos de mercado, análise de lançamentos e dados sociodemográficos"
+      },
+      "https://urbit.com.br/": {
+        "id": 32,
+        "publisher": "Urbit",
+        "url": "https://urbit.com.br/",
+        "title": "Urbit - Inteligência de Mercado Imobiliário",
+        "info": "APIs de dados territoriais, precificação de lançamentos, análise de público-alvo, índices de qualidade e acessibilidade em 48 cidades brasileiras, cobertura +120 informações por endereço"
+      },
+      "https://servicodados.ibge.gov.br/api/docs/": {
+        "id": 33,
+        "publisher": "IBGE",
+        "url": "https://servicodados.ibge.gov.br/api/docs/",
+        "title": "APIs de Dados do IBGE",
+        "info": "APIs oficiais para dados demográficos (Localidades, Pesquisas, Agregados), malhas geográficas e dados socioeconômicos com versão 4.0 disponível para malhas"
+      },
+      "https://www.registrodeimoveis.org.br/portal-estatistico-registral": {
+        "id": 34,
+        "publisher": "Registro de Imóveis do Brasil",
+        "url": "https://www.registrodeimoveis.org.br/portal-estatistico-registral",
+        "title": "Portal Estatístico Registral",
+        "info": "Dados abertos desde 2012 com transferências imobiliárias, tipologias de registros, estatísticas de eficiência e prazos de resolução de conflitos em formato XLSX e PDF"
+      },
+      "https://dadosabertos.bcb.gov.br/dataset/informacoes-do-mercado-imobiliario": {
+        "id": 35,
+        "publisher": "Banco Central do Brasil",
+        "url": "https://dadosabertos.bcb.gov.br/dataset/informacoes-do-mercado-imobiliario",
+        "title": "Informações do Mercado Imobiliário - BCB",
+        "info": "Mais de 4.000 séries mensais sobre crédito imobiliário, direcionamento de recursos e características de imóveis financiados via API OData, CSV, JSON, XML"
+      },
+      "https://brasilapi.com.br/docs": {
+        "id": 36,
+        "publisher": "Brasil API",
+        "url": "https://brasilapi.com.br/docs",
+        "title": "Brasil API - Dados Cadastrais e Fiscais",
+        "info": "APIs gratuitas para CEP (com geolocalização), CNPJ (dados empresariais completos) e IBGE (municípios/estados) para automação de cadastros e análise de mercado"
+      },
+      "https://brain.srv.br/conteudos/post/geobrain-a-ferramenta-de-georreferenciamento-mais-completa-do-mercado-imobiliario": {
+        "id": 37,
+        "publisher": "Brain Inteligência Estratégica",
+        "url": "https://brain.srv.br/conteudos/post/geobrain-a-ferramenta-de-georreferenciamento-mais-completa-do-mercado-imobiliario",
+        "title": "GeoBrain - Georreferenciamento Imobiliário",
+        "info": "Plataforma de georreferenciamento com identificação de imóveis, zonas de influência, análise de concorrentes, dados históricos e atualizações constantes"
+      },
+      "https://contempothemes.com/google-analytics-4-real-estate-tracking-guide/": {
+        "id": 38,
+        "publisher": "Contempo Themes",
+        "url": "https://contempothemes.com/google-analytics-4-real-estate-tracking-guide/",
+        "title": "Google Analytics 4 para Imóveis - Guia Completo",
+        "info": "Configurações específicas para setor imobiliário: tracking de eventos, geolocalização, conversões, cross-domain tracking e relatórios personalizados"
+      }
+    }
+  }
+}

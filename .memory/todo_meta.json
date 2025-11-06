@@ -3,37 +3,37 @@
     "Coordinator": {
       "1": {
         "id": "1",
-        "content": "Pesquisar ferramentas de automação de marketing imobiliário",
-        "details": "Identificar e analisar as principais plataformas de automação de marketing voltadas para o setor imobiliário, incluindo recursos, preços e casos de uso.",
-        "status": "pending",
+        "content": "Pesquisar ferramentas de automação de marketing para corretores",
+        "details": "Identificar e analisar plataformas de automação específicas para corretores: CRM imobiliários, sistemas de lead management, automação de WhatsApp, marketing por email, ferramentas de segmentação de clientes, e plataformas integradas para gestão de vendas.",
+        "status": "completed",
         "priority": "high"
       },
       "2": {
         "id": "2",
-        "content": "Investigar agentes de IA para vendas imobiliárias",
-        "details": "Buscar informações sobre chatbots, assistentes virtuais e agentes de IA específicos para vendas de imóveis, suas funcionalidades e eficácia.",
-        "status": "pending",
+        "content": "Investigar agentes de IA e chatbots para corretores",
+        "details": "Buscar informações sobre chatbots específicos para imobiliárias, assistentes virtuais para atendimento de leads, agentes de qualificação automática, chatbots para WhatsApp Business, e soluções de IA para atendimento 24/7.",
+        "status": "completed",
         "priority": "high"
       },
       "3": {
         "id": "3",
         "content": "Analisar estratégias de marketing digital imobiliário",
         "details": "Pesquisar tendências atuais, melhores práticas e casos de sucesso em marketing digital para o setor imobiliário.",
-        "status": "pending",
+        "status": "completed",
         "priority": "high"
       },
       "4": {
         "id": "4",
         "content": "Explorar dados de usuários e ferramentas específicas",
         "details": "Buscar informações sobre plataformas como TripAdvisor, Google Maps e outras ferramentas que podem ser integradas para marketing imobiliário.",
-        "status": "pending",
+        "status": "completed",
         "priority": "medium"
       },
       "5": {
         "id": "5",
         "content": "Sintetizar insights e criar relatório final",
         "details": "Compilar todos os achados em um relatório abrangente com recomendações práticas e estratégias implementáveis.",
-        "status": "pending",
+        "status": "completed",
         "priority": "high"
       }
     }
