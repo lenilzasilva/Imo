@@ -3,38 +3,38 @@
     "Coordinator": {
       "1": {
         "id": "1",
-        "content": "Pesquisar ferramentas de automação de marketing para corretores",
-        "details": "Identificar e analisar plataformas de automação específicas para corretores: CRM imobiliários, sistemas de lead management, automação de WhatsApp, marketing por email, ferramentas de segmentação de clientes, e plataformas integradas para gestão de vendas.",
-        "status": "completed",
+        "content": "Obter credenciais Supabase para backend da plataforma",
+        "details": "Configurar autenticação Supabase para armazenar dados da imobiliária, leads, imóveis e integrações com ferramentas externas",
+        "status": "pending",
         "priority": "high"
       },
       "2": {
         "id": "2",
-        "content": "Investigar agentes de IA e chatbots para corretores",
-        "details": "Buscar informações sobre chatbots específicos para imobiliárias, assistentes virtuais para atendimento de leads, agentes de qualificação automática, chatbots para WhatsApp Business, e soluções de IA para atendimento 24/7.",
-        "status": "completed",
+        "content": "Desenvolver plataforma web full-stack para imobiliária",
+        "details": "Criar sistema completo com: 1) Dashboard principal com métricas de vendas, 2) Gestão de imóveis e leads, 3) Integração com APIs externas (ManyChat, Listmonk, Google Analytics), 4) Painéis de automação, 5) Relatórios e analytics, 6) Sistema de login para equipe",
+        "status": "pending",
         "priority": "high"
       },
       "3": {
         "id": "3",
-        "content": "Analisar estratégias de marketing digital imobiliário",
-        "details": "Pesquisar tendências atuais, melhores práticas e casos de sucesso em marketing digital para o setor imobiliário.",
-        "status": "completed",
+        "content": "Implementar integrações com ferramentas open source",
+        "details": "Conectar plataforma com: 1) EspoCRM via API, 2) ManyChat webhooks, 3) Listmonk API, 4) Google Analytics, 5) Google Maps para geolocalização, 6) Automação de WhatsApp, 7) Campanhas de email marketing",
+        "status": "pending",
         "priority": "high"
       },
       "4": {
         "id": "4",
-        "content": "Explorar dados de usuários e ferramentas específicas",
-        "details": "Buscar informações sobre plataformas como TripAdvisor, Google Maps e outras ferramentas que podem ser integradas para marketing imobiliário.",
-        "status": "completed",
+        "content": "Criar interface otimizada para pequenas imobiliárias",
+        "details": "Desenvolver UX específica para: 1) Corretores (gestão de leads e visitas), 2) Gerentes (dashboard com KPIs), 3) Marketing (campanhas e conteúdo), 4) Administradores (configurações e usuários)",
+        "status": "pending",
         "priority": "medium"
       },
       "5": {
         "id": "5",
-        "content": "Sintetizar insights e criar relatório final",
-        "details": "Compilar todos os achados em um relatório abrangente com recomendações práticas e estratégias implementáveis.",
-        "status": "completed",
-        "priority": "high"
+        "content": "Deploy e documentação da plataforma",
+        "details": "Fazer deploy da aplicação, criar manual do usuário, configurar backup automático e monitorar performance",
+        "status": "pending",
+        "priority": "medium"
       }
     }
   }
