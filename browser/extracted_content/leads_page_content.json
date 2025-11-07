@@ -1,0 +1,29 @@
+📄 Extracted from page: Plataforma Imobiliária
+URL: https://bfee3d19b6ro.space.minimax.io/leads
+
+Extracted content:
+```json
+{
+    "title": "Plataforma Imobiliária",
+    "url": "https://bfee3d19b6ro.space.minimax.io/leads",
+    "summary": "A página de leads da Plataforma Imobiliária exibe uma interface de gerenciamento de leads, com estatísticas de leads por status (Novos, Contatados, Qualificados, Negociação, Ganhos) e uma tabela detalhada listando os leads existentes. A tabela inclui informações como nome, contato (email e telefone), status, score, origem e data de registro do lead. Atualmente, dois leads, Maria Silva e João Silva, estão listados como 'novos'.",
+    "key_points": [
+        "Página de gerenciamento de Leads com visão geral e detalhes.",
+        "Indicadores de leads por status: Novos (2), Contatados (0), Qualificados (0), Negociação (0), Ganhos (0).",
+        "Botão para adicionar 'Novo Lead'.",
+        "Filtros de status disponíveis: Todos, Novo, Contatado, Qualificado, Visita Agendada, Proposta, Negociação, Ganho, Perdido.",
+        "Lista de leads detalhada, incluindo:",
+        "- **Maria Silva**: email: maria.silva@email.com, telefone: (11) 98765-4321, status: novo, score: 0, origem: website, data: 06/11/2025.",
+        "- **João Silva**: email: joao@teste.com, telefone: 11999999999, status: novo, score: 0, origem: whatsapp, data: 06/11/2025."
+    ],
+    "relevant_links": [
+        "/dashboard",
+        "/properties",
+        "/leads",
+        "/campaigns",
+        "/analytics",
+        "/settings"
+    ],
+    "file_name": "leads_page_content.json"
+}
+```

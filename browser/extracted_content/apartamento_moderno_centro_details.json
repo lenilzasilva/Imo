@@ -1,0 +1,29 @@
+📄 Extracted from page: Plataforma Imobiliária
+URL: https://bfee3d19b6ro.space.minimax.io/properties
+
+Extracted content:
+```json
+{
+    "title": "Plataforma Imobiliária",
+    "url": "https://bfee3d19b6ro.space.minimax.io/properties",
+    "summary": "A página apresenta uma plataforma imobiliária para gerenciamento de portfólio de imóveis. O conteúdo foca na listagem de propriedades, destacando um 'Apartamento Moderno no Centro' localizado em Centro, São Paulo, com o preço de venda atualizado em R$ 420.000,00. A plataforma oferece opções de filtro por status e ferramentas de gerenciamento para cada imóvel.",
+    "key_points": [
+        "A página é uma plataforma imobiliária que exibe listagens de imóveis.",
+        "O imóvel 'Apartamento Moderno no Centro' está listado para venda.",
+        "Localização do apartamento: Centro, São Paulo.",
+        "Preço atualizado do 'Apartamento Moderno no Centro': R$ 420.000,00.",
+        "O status do apartamento é 'Disponível' para 'Venda'.",
+        "A listagem do apartamento inclui a identificação '8532' (possível código ou metragem/identificador).",
+        "A plataforma oferece links de navegação para Dashboard, Imóveis, Leads, Campanhas, Analytics e Configurações."
+    ],
+    "relevant_links": [
+        "/dashboard",
+        "/properties",
+        "/leads",
+        "/campanhas",
+        "/analytics",
+        "/settings"
+    ],
+    "file_name": "apartamento_moderno_centro_details.json"
+}
+```

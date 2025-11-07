@@ -1,0 +1,33 @@
+📄 Extracted from page: Plataforma Imobiliária
+URL: https://bfee3d19b6ro.space.minimax.io/campaigns
+
+Extracted content:
+```json
+{
+  "title": "Plataforma Imobiliária",
+  "url": "https://bfee3d19b6ro.space.minimax.io/campaigns",
+  "summary": "A página de campanhas da Plataforma Imobiliária apresenta uma visão geral das campanhas de marketing, incluindo o total de campanhas, campanhas ativas e agendadas. O destaque é dado à 'Campanha Black Friday', detalhando seu status como agendada e seu tipo como e-mail, com todas as métricas de desempenho (impressões, cliques, conversões, custo) atualmente em zero. A página também oferece opções de navegação para outras seções da plataforma.",
+  "key_points": [
+    "A página é a seção de gerenciamento de campanhas da plataforma.",
+    "O total de campanhas registradas é 1.",
+    "Nenhuma campanha está ativa (0 Ativas).",
+    "Uma campanha está agendada (1 Agendada).",
+    "Detalhes específicos da 'Campanha Black Friday' foram extraídos.",
+    "Status da 'Campanha Black Friday': 'agendada'.",
+    "Tipo/Canal da 'Campanha Black Friday': 'email'.",
+    "Impressões da 'Campanha Black Friday': 0.",
+    "Cliques da 'Campanha Black Friday': 0.",
+    "Conversões da 'Campanha Black Friday': 0.",
+    "Custo da 'Campanha Black Friday': R$ 0."
+  ],
+  "relevant_links": [
+    "/dashboard",
+    "/properties",
+    "/leads",
+    "/campaigns",
+    "/analytics",
+    "/settings"
+  ],
+  "file_name": "plataforma_imobiliaria_campanhas_black_friday.json"
+}
+```
