@@ -1,0 +1,21 @@
+📄 Extracted from page: Plataforma Imobiliária
+URL: https://axmohiczjbpv.space.minimax.io/settings
+
+Extracted content:
+```json
+{
+    "title": "Plataforma Imobiliária",
+    "url": "https://axmohiczjbpv.space.minimax.io/settings",
+    "summary": "The 'Integrações' (Integrations) section on the platform's settings page outlines the available options for connecting external services via APIs and webhooks. It specifically lists ManyChat, Listmonk, and Google Analytics as services that can be integrated. All three are currently reported as 'Não configurado' (Not configured). The section also includes a call to action to 'Configurar Integrações' (Configure Integrations).",
+    "key_points": [
+        "The platform offers an 'Integrações' section for APIs and webhooks.",
+        "ManyChat is an available integration option.",
+        "Listmonk is an available integration option.",
+        "Google Analytics is an available integration option.",
+        "All listed integrations (ManyChat, Listmonk, Google Analytics) are currently not configured.",
+        "There is a clear prompt to 'Configurar Integrações' to set up these connections."
+    ],
+    "relevant_links": [],
+    "file_name": "integrations_settings.json"
+}
+```

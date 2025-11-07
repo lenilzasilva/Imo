@@ -1,2 +1,3 @@
-2025/11/06-05:42:51.341 489 Creating DB /workspace/browser/user_data/Default/GCM Store/Encryption since it was missing.
-2025/11/06-05:42:51.360 489 Reusing MANIFEST /workspace/browser/user_data/Default/GCM Store/Encryption/MANIFEST-000001
+2025/11/07-01:46:45.161 1adc Reusing MANIFEST /workspace/browser/user_data/Default/GCM Store/Encryption/MANIFEST-000001
+2025/11/07-01:46:45.167 1adc Recovering log #3
+2025/11/07-01:46:45.167 1adc Reusing old log /workspace/browser/user_data/Default/GCM Store/Encryption/000003.log 

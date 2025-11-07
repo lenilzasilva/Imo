@@ -1,2 +1,3 @@
-2025/11/06-05:42:48.995 489 Creating DB /workspace/browser/user_data/Default/shared_proto_db/metadata since it was missing.
-2025/11/06-05:42:49.018 489 Reusing MANIFEST /workspace/browser/user_data/Default/shared_proto_db/metadata/MANIFEST-000001
+2025/11/07-01:46:42.913 1ae7 Reusing MANIFEST /workspace/browser/user_data/Default/shared_proto_db/metadata/MANIFEST-000001
+2025/11/07-01:46:42.919 1ae7 Recovering log #3
+2025/11/07-01:46:42.922 1ae7 Reusing old log /workspace/browser/user_data/Default/shared_proto_db/metadata/000003.log 
