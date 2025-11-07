@@ -887,11 +887,92 @@
 **/*.zip
 
 # ==============================================================================
-# PROJECT SPECIFIC
+# PLATAFORMA IMOBILIÁRIA - PROJECT SPECIFIC
 # ==============================================================================
-# Add your project-specific ignores here
-# workspace/
-# data/
-# uploads/
-# downloads/
+
+# Plataforma específica
+data/
+uploads/
+downloads/
+tmp/
+temp/
+backups/
+
+# Imagens e assets temporários
+public/uploads/*
+!public/uploads/.gitkeep
+imgs/temp/
+charts/temp/
+
+# Configurações locais
+config.local.js
+settings.local.js
+*.local
+
+# Supabase local
+.supabase/
+.supabase/*
+
+# Database local
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Edge Functions
+supabase/functions/*/index.ts.bak
+
+# Logs específicos
+logs/integracoes.log
+logs/app.log
+*.log.*
+
+# Arquivos de teste
+test-results/
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+
+# Cobertura de testes
+coverage/
+.nyc_output/
+
+# Build outputs específicos
+build/
+dist/
+.out/
+.next/
+
+# Cache específicos
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# Dependências
+node_modules/
+.pnp.*
+.pnp
+
+# Certificados e chaves
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+service-account*.json
+
+# Arquivos de configuração de ambiente
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+!**/.env.example
+
+# Gerado automaticamente
+auto-generated/
+.generated/
 
